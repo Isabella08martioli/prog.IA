@@ -32,14 +32,14 @@ const perguntas = [
         ]
     },
     {
-        enunciado: "A sua cor favorita é um tom frio ou quente?",
+        enunciado: "qual clima vocẽ prefere?",
         alternativas: [
             {
-                texto: "FRIO.",
+                texto: "quente.",
                 afirmacao: "afirmação"
             },
             {
-                texto: "QUENTE.",
+                texto: "frio.",
                 afirmacao: "afirmação"
             }
         ]
@@ -105,7 +105,7 @@ function respostaSelecionada(opcaoSelecionada){
 }
 
 function mostraResultado() {
-    caixaPerguntas.textContent = " Busque sempre se conhecer, pois vocẽ é sua eterna companhia";
+    caixaPerguntas.textContent = " Busque sempre se conhecer, pois vocẽ é sua eterna companhia e merece sua melhor versão!";
     textoResultado.textContent = historiaFinal;
     caixaAlternativas.textContent = "";
 }
